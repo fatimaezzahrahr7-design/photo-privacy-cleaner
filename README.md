@@ -25,14 +25,17 @@ Photos taken on phones often contain hidden EXIF metadata, including the exact G
 - [exif-js](https://github.com/exif-js/exif-js) for metadata extraction
 - Deployed as a static site (no backend required)
 
-## Try it
+   ## Try it
 
-[Live demo link — add after deployment]
-
+   👉 [Live demo](https://fatimaezzahrahr7-design.github.io/photo-privacy-cleaner/)
 ## What I learned
 
 Building this project taught me how static/client-side web apps get deployed, how EXIF metadata works and why it's a real privacy concern, and how browser features like the Canvas API can be used for a genuine security/privacy purpose — not just graphics.
 
 ## Screenshots
 
-*(add screenshots here)*
+**Detecting hidden metadata:**
+![Detected metadata](screenshots/demo-detected.png)
+
+**After cleaning — no hidden data remains:**
+![Cleaned photo](screenshots/demo-cleaned.png)
