@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Privacy Cleaner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>📷 Photo Privacy Cleaner</h1>
+    <p class="subtitle">Check what hidden data is inside your photo, then download a cleaned version.</p>
+
+    <div class="upload-box" id="uploadBox">
+      <p>Click below to choose a photo</p>
+      <input type="file" id="photoInput" accept="image/*">
+      <img id="previewImg" class="preview hidden">
+    </div>
+
+    <div id="results" class="results hidden">
+      <h2>Hidden Data Found</h2>
+      <div id="metadataList"></div>
+      <button id="downloadBtn" class="download-btn">Download Cleaned Photo</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/exif-js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
